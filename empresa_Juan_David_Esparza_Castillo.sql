@@ -16,7 +16,7 @@ SELECT SUM(Salario) AS total_salarios FROM empleado;
 SELECT AVG(Edad) as edad_promedio FROM empleado;
 
 -- 6. Determinar cuántos empleados tiene cada departamento.
-SELECT COUNT(DeptID) AS empleado_departamento FROM empleado GROUP BY DeptID;
+SELECT DeptID, COUNT(DeptID) AS empleado_departamento FROM empleado GROUP BY DeptID;
 
 -- 7. Calcular el salario promedio de cada departamento
 SELECT AVG(Salario) AS salario_promedio_por_dept FROM empleado GROUP BY DeptID;
